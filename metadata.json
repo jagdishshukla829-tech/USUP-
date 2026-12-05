@@ -1,0 +1,6 @@
+{
+  "name": "USUP AI",
+  "description": "Advanced all-in-one AI assistant with multi-turn reasoning, live Internet search with citations, multimodal file and voice analysis, and AI Image Studio. Developed and Owned by Utkarsh Shukla, Pandey.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

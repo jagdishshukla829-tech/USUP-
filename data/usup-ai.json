@@ -1,0 +1,15 @@
+{
+  "users": [],
+  "conversations": [],
+  "messages": [],
+  "studioImages": [],
+  "uploadedFiles": [],
+  "usageLogs": [],
+  "settings": {
+    "aiRequestsPerMinute": 30,
+    "allowGuestAccess": true,
+    "defaultModel": "gemini-4-hydrogen",
+    "enableWebSearch": true,
+    "enableImageStudio": true
+  }
+}
